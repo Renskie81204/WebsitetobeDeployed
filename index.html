@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Single Page Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="welcome-screen">
+        <h1 class="welcome-text">Welcome to the Website</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#more-content">More Content</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="section hidden">
+            <h1>Hello, World!</h1>
+            <p>Scroll down to see the magic.</p>
+        </section>
+
+        <section id="about" class="section hidden">
+            <h2>About Us</h2>
+            <p>This is a single-page layout designed to showcase smooth animations and a clean user interface. We use CSS for styling and JavaScript to trigger the welcome screen and scroll events.</p>
+        </section>
+
+        <section id="more-content" class="section hidden">
+            <h2>More Content</h2>
+            <div class="cards">
+                <div class="card">Feature 1</div>
+                <div class="card">Feature 2</div>
+                <div class="card">Feature 3</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
